@@ -1,0 +1,41 @@
+{
+  "parental_relations": [
+    {
+      "child_id": 3,
+      "id": 1,
+      "partner_relation_id": 1,
+      "position": "0.00000;0.00000;0.00000"
+    }
+  ],
+  "partner_relations": [
+    {
+      "id": 1,
+      "partner_1_id": 4,
+      "partner_2_id": 2,
+      "position": "1.31375;0.00000;8.85622"
+    }
+  ],
+  "users": [
+    {
+      "birthDate": "2000-01-01",
+      "deathDate": "",
+      "id": 2,
+      "name": "Test Father",
+      "position": "5.06590;0.00000;5.91404"
+    },
+    {
+      "birthDate": "2000-01-01",
+      "deathDate": "",
+      "id": 3,
+      "name": "Test Mather",
+      "position": "-0.86593;0.00000;15.49434"
+    },
+    {
+      "birthDate": "2000-01-01",
+      "deathDate": "",
+      "id": 4,
+      "name": "Test Child",
+      "position": "-2.90490;0.00000;5.97622"
+    }
+  ]
+}
